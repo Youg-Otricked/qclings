@@ -1,5 +1,5 @@
 namespace Exported {
-    #include <IO, std>
+    #include <IO, std/io.hqc>
 }
 /*
 C^4 supports errors. Obviously. Below is a example of error types & usage. 

@@ -1,5 +1,5 @@
 namespace Exported {
-    #include <IO, std>
+    #include <IO, std/io.hqc>
 }
 /*
 Unlike structs, classes cannot be initialize using initializer lists or map initializer. You may think this makes classes much worse than structs. That would be wrong.

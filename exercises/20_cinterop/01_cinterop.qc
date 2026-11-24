@@ -1,5 +1,5 @@
 namespace Exported {
-    #include <IO, std>
+    #include <IO, std/io.hqc>
 }
 /*
 C^4 can use any C ABI (extern "C" code). You do this by:

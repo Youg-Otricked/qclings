@@ -1,5 +1,5 @@
 namespace Exported {
-    #include <IO, std>
+    #include <IO, std/io.hqc>
 }
 /*
 Arrays are just conitguous blocks of memory. Array types are just types ending in [].

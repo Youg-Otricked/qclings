@@ -2,7 +2,7 @@
 Printing prints text to the console. To print, first you must include the IO namespace.
 */
 namespace Exported {
-    #include <IO, std>
+    #include <IO, std/io.hqc>
 }
 /*
 Chapter 18 & 19 explain the above. Just remember that exactly is required.

@@ -1,5 +1,5 @@
 namespace Exported {
-    #include <IO, std>
+    #include <IO, std/io.hqc>
 }
 
 /* all code starts in the first line of the `main` function. We will cover functions later

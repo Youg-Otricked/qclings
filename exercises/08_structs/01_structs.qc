@@ -1,5 +1,5 @@
 namespace Exported {
-    #include <IO, std>
+    #include <IO, std/io.hqc>
 }
 /*
 A struct lets you create your own type (a `user type`. Creative, I know) by grouping multiple fields together.

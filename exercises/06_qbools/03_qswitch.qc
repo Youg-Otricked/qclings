@@ -1,5 +1,5 @@
 namespace Exported {
-    #include <IO, std>
+    #include <IO, std/io.hqc>
 }
 /*
 What if we want to do somthing other than multi-branch? Like check for both SPECIFICALLY?
