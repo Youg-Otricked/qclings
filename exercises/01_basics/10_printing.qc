@@ -6,9 +6,8 @@ int main() {
 /*
 qout can print variables using format specifiers, which tells C^4 which type to format the data as.
 
-%i = int
-%d = double
-%f = float
+%i/d = int
+%f = double/float
 %c = char
 %s = char*
 
