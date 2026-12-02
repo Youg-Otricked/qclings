@@ -19,6 +19,6 @@ TODO: Write a function, isPositive, which returns false if x is less than 0 and 
 
 // Don't touch below this line.
 int main() {
-    IO::qout("%b, %b, %b", isPositive(21), isPositive(-12), isPositive(0));
+    IO::qout("%t, %t, %t", isPositive(21), isPositive(-12), isPositive(0));
     return 0;
 }

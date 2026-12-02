@@ -10,6 +10,6 @@ bool flag = true;
 TODO: Make a boolean called finished and assign it to true
 */
     // Don't touch below this line
-    IO::qout("%b", finished);
+    IO::qout("%t", finished);
     return 0;
 }

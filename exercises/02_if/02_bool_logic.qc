@@ -32,6 +32,6 @@ TODO: make the printed value true if (x and y) or (x xor z) is true.
     bool y = false;
     bool z = true;
     // Don't touch above this line
-    IO::qout("%b", /* put your condition here! */);
+    IO::qout("%t", /* put your condition here! */);
     return 0;
 }

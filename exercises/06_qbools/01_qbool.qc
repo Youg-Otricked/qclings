@@ -52,6 +52,6 @@ QBools have 8 special operators:
 
 // Don't touch below this line
 int main() {
-    IO::qout("%b, %b", isTrue(qfalse), isTrue(both));
+    IO::qout("%t, %t", isTrue(qfalse), isTrue(both));
     return 0;
 }

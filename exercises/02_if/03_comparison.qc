@@ -17,6 +17,6 @@ QuarticC also has comparison operators.
     int y = 21;
     // TODO: create a boolean b thats value is true if x is more than y
     // Don't touch below this line
-    IO::qout("%b", b);
+    IO::qout("%t", b);
     return 0;
 }

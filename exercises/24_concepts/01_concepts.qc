@@ -111,6 +111,6 @@ concept Printable {
 }
 // TODO: Make the struct prove Printable
 int main() {
-    IO::qout("%b", Printable proved_by Paper);
+    IO::qout("%t", Printable proved_by Paper);
     return 0;
 }
