@@ -16,13 +16,13 @@ Constants cannot be reassigned.
 
 long int z = 1234567890;
 
-Long int is 2x the size of a int. Long int maximum is 9,223,372,036,854,775,807 instead of 2 billion
+Long int is 2^32 times (32 bits larger) than the size of a int. Long int maximum is 9,223,372,036,854,775,807 instead of 2 billion
 
 3. short
 
 short int x = 32767;
 
-Short int is half the size of a normal int. Max is 32767
+Short int is 2^16 times (16 bits) smaller than the size of a normal int. Max is 32767
 
 You can combine an arithmetic operator with =
 to modify a variable using its current value.
